@@ -19,7 +19,7 @@ locals {
   # Standard repository configuration settings
   standard_settings = {
     visibility           = "public"
-    has_issues           = true
+    has_issues           = false
     has_projects         = true
     has_wiki             = true
     allow_merge_commit   = true
